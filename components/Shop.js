@@ -11,6 +11,13 @@ function Rv({children,className="",d=0,as:T="div"}){
 }
 const Words=({text,start=0})=>text.split(" ").map((w,i)=><span key={i} className="word mr-[.25em]" style={{animationDelay:`${start+i*90}ms`}}>{w}</span>);
 
+const Diamond=({className=""})=>(
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinejoin="round" strokeLinecap="round" className={className} aria-hidden="true">
+    <path d="M18 4h28l14 16-28 32L4 20z"/>
+    <path d="M4 20h56M22 20l10 32 10-32M18 4l4 16 10-16 10 16 4-16"/>
+  </svg>
+);
+
 export default function Shop(){
   const [cart,setCart]=useState([]),[open,setOpen]=useState(false),[toast,setToast]=useState("");
   const hero=useRef(null);
@@ -25,7 +32,7 @@ export default function Shop(){
   return (<>
   <header className="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-black/60 backdrop-blur-xl backdrop-saturate-150">
     <nav className="mx-auto flex h-12 max-w-6xl items-center justify-between px-5 text-[13px] text-white/80">
-      <a href="#top" className="text-base font-semibold tracking-[.3em] text-white">KALOX</a>
+      <a href="#top" className="flex items-center gap-2.5 text-base font-semibold tracking-[.3em] text-white"><Diamond className="h-5 w-[22px] text-white"/>KALOX</a>
       <div className="hidden gap-8 sm:flex">{[["Collection","#collection"],["Shop","#shop"],["Craft","#craft"],["Visit","#visit"]].map(([l,h])=><a key={h} href={h} className="transition hover:text-white">{l}</a>)}</div>
       <button onClick={()=>setOpen(true)} aria-label="Open bag" className="rounded-full px-3 py-1 transition hover:bg-white/10">Bag{count>0&&<span className="ml-2 rounded-full bg-royal px-2 py-0.5 text-xs text-white">{count}</span>}</button>
     </nav>
@@ -43,7 +50,7 @@ export default function Shop(){
       </div>
       <div className="relative mt-10 w-full max-w-5xl overflow-hidden"
         style={{transform:"scale(calc(.62 + var(--p)*.38))",borderRadius:"calc(40px - var(--p)*20px)",willChange:"transform"}}>
-        <img src="/images/chains.jpg" alt="Three gold chains draped over a hand" className="h-[55vh] w-full object-cover object-[50%_35%]"/>
+        <img src="/images/ice.jpg" alt="Iced out Cuban link chains worn on the neck" className="h-[55vh] w-full object-cover object-[50%_62%]"/>
       </div>
     </div>
   </section>
