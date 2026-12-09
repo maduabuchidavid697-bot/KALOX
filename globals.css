@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{background:#000;color:#fff}
+:focus-visible{outline:2px solid #5B7CFF;outline-offset:3px;border-radius:8px}
+.word{display:inline-block;opacity:0;transform:translateY(40px);filter:blur(10px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none;filter:none}}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.marquee{display:flex;width:max-content;animation:mq 38s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img{transform:scale(1.06)}
+@media (prefers-reduced-motion:reduce){.word,.rv{opacity:1;transform:none;filter:none;animation:none;transition:none}.marquee{animation:none}html{scroll-behavior:auto}}
