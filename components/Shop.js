@@ -32,7 +32,7 @@ export default function Shop(){
   return (<>
   <header className="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-black/60 backdrop-blur-xl backdrop-saturate-150">
     <nav className="mx-auto flex h-12 max-w-6xl items-center justify-between px-5 text-[13px] text-white/80">
-      <a href="#top" className="flex items-center gap-2.5 text-base font-semibold tracking-[.3em] text-white"><Diamond className="h-5 w-[22px] text-white"/>KALOX</a>
+      <a href="#top" className="flex items-center gap-2.5 text-base font-semibold tracking-[.3em] text-white">KALOX<Diamond className="h-5 w-[22px] text-white"/></a>
       <div className="hidden gap-8 sm:flex">{[["Collection","#collection"],["Shop","#shop"],["Craft","#craft"],["Visit","#visit"]].map(([l,h])=><a key={h} href={h} className="transition hover:text-white">{l}</a>)}</div>
       <button onClick={()=>setOpen(true)} aria-label="Open bag" className="rounded-full px-3 py-1 transition hover:bg-white/10">Bag{count>0&&<span className="ml-2 rounded-full bg-royal px-2 py-0.5 text-xs text-white">{count}</span>}</button>
     </nav>
