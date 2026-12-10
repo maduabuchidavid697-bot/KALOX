@@ -11,3 +11,7 @@ body{background:#000;color:#fff}
 .zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .zoom:hover img{transform:scale(1.06)}
 @media (prefers-reduced-motion:reduce){.word,.rv{opacity:1;transform:none;filter:none;animation:none;transition:none}.marquee{animation:none}html{scroll-behavior:auto}}
+h1,h2,h3{font-family:var(--font-display),Georgia,serif;font-weight:400;letter-spacing:-.015em}
+h2{line-height:1.02}
+.marquee-rev{animation-direction:reverse}
+.marquee:hover{animation-play-state:paused}

@@ -1,4 +1,7 @@
 import "./globals.css";
-export const metadata={title:"KALOX — Fine jewellery, worn with ease",description:"Chains, studs, pendants and bridal sets crafted to be lived in. Welcome to KALOX."};
+import {Instrument_Serif,Manrope} from "next/font/google";
+const display=Instrument_Serif({subsets:["latin"],weight:"400",variable:"--font-display"});
+const sans=Manrope({subsets:["latin"],variable:"--font-sans"});
+export const metadata={title:"KALOX — Ice, silver and fine jewellery",description:"Iced watches, chains, studs and pendants. Welcome to KALOX."};
 export const viewport={themeColor:"#000000"};
-export default function RootLayout({children}){return(<html lang="en"><body className="font-sans">{children}</body></html>)}
+export default function RootLayout({children}){return(<html lang="en" className={`${display.variable} ${sans.variable}`}><body className="font-sans">{children}</body></html>)}
