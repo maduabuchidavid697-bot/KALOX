@@ -1,6 +1,16 @@
 "use client";
 import {useEffect,useRef,useState} from "react";
-import {products} from "./data";
+const products=[
+  { id: "gold-chain-trio", name: "Gold Chain Trio", note: "Three chains, one effortless layer", price: 485000, img: "/images/chains.jpg" },
+  { id: "teardrop-pearl-pendant", name: "Teardrop & Pearl Pendant", note: "Sterling silver with a baroque pearl", price: 210000, img: "/images/pendant.jpg" },
+  { id: "iced-cuban-choker", name: "Iced Cuban Choker", note: "Pavé-set links, box clasp", price: 620000, img: "/images/cuban.jpg" },
+  { id: "rose-gold-tennis-stack", name: "Rose Gold Tennis Stack", note: "Brilliant stones, stacked for presence", price: 890000, img: "/images/rose-stack.jpg" },
+  { id: "kite-pave-studs", name: "Kite Pavé Studs", note: "Micro-set, sharp at every angle", price: 145000, img: "/images/kite-studs.jpg" },
+  { id: "frost-halo-stud", name: "Frost Halo Stud", note: "A centre stone in a crown of light", price: 168000, img: "/images/halo-stud.jpg" },
+  { id: "soiree-set", name: "Soirée Set", note: "Drop earrings, Y-necklace and bracelet", price: 340000, img: "/images/soiree-set.jpg" },
+  { id: "infinity-ice-choker", name: "Infinity Ice Choker", note: "Pavé-set infinity links", price: 560000, img: "/images/jollie.jpg" },
+  { id: "gift-box-set", name: "The Gift Box Set", note: "Chain, bracelet, pendant and watch", price: 1500000, img: "/images/people.jpg" },
+];
 const money=n=>new Intl.NumberFormat("en-NG",{style:"currency",currency:"NGN",maximumFractionDigits:0}).format(n);
 
 function Rv({children,className="",d=0,as:T="div"}){
