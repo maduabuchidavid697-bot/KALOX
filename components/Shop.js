@@ -39,7 +39,7 @@ export default function Shop(){
   <section className="relative overflow-hidden pb-16 pt-20 text-center">
     <div className="pointer-events-none absolute left-1/2 top-16 h-[50vh] w-[50vh] -translate-x-1/2 rounded-full bg-royal/40 blur-[140px]"/>
     <div className="relative mx-auto max-w-5xl px-5">
-      <p className="word mb-5 text-lg text-white/70" style={{animationDelay:"100ms"}}>Welcome to KALOX.Where the ICE never melts.</p>
+      <p className="word mb-5 text-lg text-white/70" style={{animationDelay:"100ms"}}>Welcome to KALOX. Where the ICE never melts.</p>
       <h1 className="text-6xl uppercase leading-[.95] sm:text-8xl"><Words text="Ice so cold it's illegal" start={300}/></h1>
       <div className="word mt-9 flex justify-center gap-3" style={{animationDelay:"1200ms"}}>
         <a href="#shop" className="rounded-full bg-royal px-7 py-3 text-[15px] font-medium transition hover:bg-royal-glow">Shop the ice</a>
