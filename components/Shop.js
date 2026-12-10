@@ -1,15 +1,14 @@
 "use client";
 import {useEffect,useRef,useState} from "react";
 const products=[
-  { id: "gold-chain-trio", name: "Gold Chain Trio", note: "Three chains, one effortless layer", price: 485000, img: "/images/chains.jpg" },
-  { id: "teardrop-pearl-pendant", name: "Teardrop & Pearl Pendant", note: "Sterling silver with a baroque pearl", price: 210000, img: "/images/pendant.jpg" },
+  { id: "double-cuban-ice-chain", name: "Double Cuban Ice Chain", note: "Two rows of pavé-set links", price: 780000, img: "/images/ice.jpg" },
+  { id: "infinity-ice-choker", name: "Infinity Ice Choker", note: "Pavé-set infinity links", price: 560000, img: "/images/jollie.jpg" },
+  { id: "gift-box-set", name: "The Gift Box Set", note: "Chain, bracelet, pendant and watch", price: 1500000, img: "/images/people.jpg" },
   { id: "iced-cuban-choker", name: "Iced Cuban Choker", note: "Pavé-set links, box clasp", price: 620000, img: "/images/cuban.jpg" },
   { id: "rose-gold-tennis-stack", name: "Rose Gold Tennis Stack", note: "Brilliant stones, stacked for presence", price: 890000, img: "/images/rose-stack.jpg" },
   { id: "kite-pave-studs", name: "Kite Pavé Studs", note: "Micro-set, sharp at every angle", price: 145000, img: "/images/kite-studs.jpg" },
   { id: "frost-halo-stud", name: "Frost Halo Stud", note: "A centre stone in a crown of light", price: 168000, img: "/images/halo-stud.jpg" },
   { id: "soiree-set", name: "Soirée Set", note: "Drop earrings, Y-necklace and bracelet", price: 340000, img: "/images/soiree-set.jpg" },
-  { id: "infinity-ice-choker", name: "Infinity Ice Choker", note: "Pavé-set infinity links", price: 560000, img: "/images/jollie.jpg" },
-  { id: "gift-box-set", name: "The Gift Box Set", note: "Chain, bracelet, pendant and watch", price: 1500000, img: "/images/people.jpg" },
 ];
 const money=n=>new Intl.NumberFormat("en-NG",{style:"currency",currency:"NGN",maximumFractionDigits:0}).format(n);
 
@@ -53,7 +52,7 @@ export default function Shop(){
     <div className="sticky top-0 flex h-screen flex-col items-center justify-center overflow-hidden px-5 text-center">
       <div className="pointer-events-none absolute left-1/2 top-1/3 h-[60vh] w-[60vh] -translate-x-1/2 rounded-full bg-royal/40 blur-[140px]"/>
       <p className="word relative mb-4 text-lg text-white/70" style={{animationDelay:"100ms"}}>Welcome to KALOX. We saved you a seat.</p>
-      <h1 className="relative max-w-4xl text-5xl font-semibold leading-[1.02] tracking-tight sm:text-7xl"><Words text="Jewellery that feels like coming home." start={300}/></h1>
+      <h1 className="relative max-w-4xl text-5xl font-semibold leading-[1.02] tracking-tight sm:text-7xl"><Words text="Ice so cold it's illegal." start={300}/></h1>
       <div className="word relative mt-8 flex gap-3" style={{animationDelay:"1100ms"}}>
         <a href="#shop" className="rounded-full bg-royal px-7 py-3 text-[15px] font-medium transition hover:bg-royal-glow">Shop the collection</a>
         <a href="#craft" className="rounded-full border border-white/30 px-7 py-3 text-[15px] transition hover:bg-white/10">How we make it</a>
@@ -73,9 +72,9 @@ export default function Shop(){
   <section id="collection" className="mx-auto max-w-6xl px-5 py-28">
     <Rv><h2 className="max-w-2xl text-4xl font-semibold tracking-tight sm:text-6xl">Three ways to shine. All of them yours.</h2></Rv>
     <div className="mt-14 grid gap-5 md:grid-cols-3 md:grid-rows-2">
-      {[{t:"Everyday chains",s:"Layer them or wear one",i:"/images/chains.jpg",c:"md:row-span-2"},
+      {[{t:"Cuban links",s:"Heavy, bright, unmissable",i:"/images/ice.jpg",c:"md:row-span-2"},
         {t:"Iced & icy",s:"Pavé that catches every room",i:"/images/cuban.jpg",c:"md:col-span-2"},
-        {t:"Pearl & silver",s:"Quiet, sculptural, timeless",i:"/images/pendant.jpg",c:"md:col-span-2"}].map((x,n)=>
+        {t:"Infinity ice",s:"Sculptural links, full sparkle",i:"/images/jollie.jpg",c:"md:col-span-2"}].map((x,n)=>
         <Rv key={x.t} d={n*120} className={`zoom group relative min-h-[320px] overflow-hidden rounded-[28px] bg-neutral-900 ${x.c}`}>
           <img src={x.i} alt={x.t} className="absolute inset-0 h-full w-full object-cover"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent"/>
